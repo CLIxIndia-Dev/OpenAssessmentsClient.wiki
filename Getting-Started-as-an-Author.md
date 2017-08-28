@@ -1,0 +1,1 @@
+This is the placeholder for getting started as an author.
