@@ -1,0 +1,1 @@
+This is a placeholder for how to author different question types.
