@@ -439,7 +439,25 @@ A single feedback field is at the bottom of the question, which is shown to the 
 
 # Short Answer
 ## Description
+This question type shows a text entry box to the student and accepts text input.
+
+### Author View
+!! Image of author view !!
+
+### Student View
+!! Image of student view !!
 
 ## Other Authored Inputs
+You can select the size of the displayed text box (small, medium, or large). While the assessment player does not enforce any text limitations, the box size is supposed to indicate to the student how much to type. For example, a small box will accept a couple of words, while a large box will accept a paragraph. So depending on what you are asking the students to type out, you can select an appropriately sized text entry box.
+
+!! Image of box size selector !!
+
+!! Image of rendered box size in player !! 
+
 ## Indicating Correctness
+All text entries are accepted, so there is no way to indicate correctness.
+
 ## Providing Feedback
+A single feedback field is provided at the bottom of the question. This is shown to the student upon submission of their response.
+
+!! Image of feedback field !!
