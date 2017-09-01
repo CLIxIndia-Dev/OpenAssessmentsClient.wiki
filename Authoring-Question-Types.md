@@ -272,6 +272,10 @@ You can also delete the option with the `X` icon on the right.
 
 !! Image of the delete icon !!
 
+You can set the time-limit for the audio recording, to adjust to the expected length of audio. The default (and maximum allowable) is 240 seconds (4 minutes), and can be as low as 1 second (though this is unrealistic and will not capture any audio).
+
+!! Image of the time length input !!
+
 ## Indicating Correctness
 All audio submissions are considered correct, so no special indicator is required.
 
@@ -339,28 +343,103 @@ Each option has a checkbox on the left, used to indicate correctness (see next s
 !! Image of the delete icon !!
 
 ## Indicating Correctness
+To indicate which set of choices is correct, you need to check the boxes on the left of each choice:
+
+!! Image of a checked choice !!
+
+Students must select **all** of the same boxes that you check. A subset of the correct choices will be evaluated as **incorrect**, i.e. the checkboxes indicate `AND`, not `OR` (both `a` AND `c` are required to be correct, **not** either `a` OR `c` are correct).
+
 ## Providing Feedback
+Two feedback fields are provided for you, one for the correct answer feedback, and the other for all incorrect responses.
+
+!! Image of two feedback fields !!
 
 # Multiple Choice
 ## Description
+This question type presents a set of choices to the student, and they have to select one, and only one, as the correct answer.
+
+### Author View
+!! Image of MC author !!
+
+### Student View
+!! Image of MC !!
+
 ## Other Authored Inputs
+Each choice will appear as a separate option bar.
+
+!! Image of an option bar. !!
+
+Each option has a radio button on the left, used to indicate correctness (see next section). You can also delete the option with the `X` icon on the right.
+
+!! Image of the delete icon !!
+
 ## Indicating Correctness
+To indicate which set of choices is correct, you need to check the radio button on the left of the correct choice:
+
+!! Image of a checked choice !!
+
 ## Providing Feedback
+For these questions, each choice has its own feedback field.
+
+!! Image of the feedback field inside the option bar !!
+
+You can type in individual, per-choice feedback. The feedback associated with the submitted response will be returned and displayed to the student. This means that you can provide choice-specific incorrect feedback, which is unique to this question type.
 
 # Multiple Choice -- Multiple Select & Reflection
 ## Description
+This question type presents a set of choices to the student, and they have to select one or more and submit them with no evaluation of correctness. This is typically used for a survey-type situation, i.e. `What did you learn in  this lesson?`.
+
+### Author View
+!! Image of MC MSR author !!
+
+### Student View
+!! Image of MC MSR !!
+
 ## Other Authored Inputs
+Each choice will appear as a separate option bar.
+
+!! Image of an option bar. !!
+
+You can also delete the option with the `X` icon on the right.
+
+!! Image of the delete icon !!
+
 ## Indicating Correctness
+Since all submissions are acceptable, there is no way to indicate or evaluate correctness.
+
 ## Providing Feedback
+A single feedback field is at the bottom of the question, which is shown to the student upon submission of their response.
+
+!! Image of feedback field !!
 
 # Multiple Choice -- Reflection
 ## Description
+This question type presents a set of choices to the student, and they have to select one and submit it with no evaluation of correctness. This is typically used for a survey-type situation, i.e. `How easily did you understand this lesson?`.
+
+### Author View
+!! Image of MC R author !!
+
+### Student View
+!! Image of MC R !!
+
 ## Other Authored Inputs
+Each choice will appear as a separate option bar.
+
+!! Image of an option bar. !!
+
+You can also delete the option with the `X` icon on the right.
+
+!! Image of the delete icon !!
+
 ## Indicating Correctness
+Since all submissions are acceptable, there is no way to indicate or evaluate correctness.
+
 ## Providing Feedback
+A single feedback field is at the bottom of the question, which is shown to the student upon submission of their response.
 
 # Short Answer
 ## Description
+
 ## Other Authored Inputs
 ## Indicating Correctness
 ## Providing Feedback
