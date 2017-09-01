@@ -49,9 +49,16 @@ For all the text in a question, we support three languages: English (default), H
 #### Question Text
 All question types have a question stem or prompt that is shown to students, for example "What is the color of the sky?". This field supports basic text formatting and image / audio / video upload.
 
-For Movable Words -- Fill in the Blank questions, you need to make sure that you include `[ _ ]` in the question text, to indicate where the blank should go, otherwise this question will break and the assessment will not render for students. Make sure that no punctuation is next to the `[ _ ]` (or include a space: `[ _ ] .` works, but `[ _ ].` breaks). For example: `The sky is [ _ ] .`.
+For Movable Words -- Fill in the Blank questions, you need to make sure that you include one (and only one) `[ _ ]` in the question text, to indicate where the blank should go, otherwise this question will break and the assessment will not render for students. Make sure that no punctuation is next to the `[ _ ]` (or include a space: `[ _ ] .` works, but `[ _ ].` breaks). For example: `The sky is [ _ ] .`. We currently do **not** support more than one blank space.
 
-When uploading images, audio, or video, you should also include all of the metadata fields, like alt-text, descriptions, transcript files, and caption files, so the media is accessible for all your students. Make sure that you **do not** change the language setting in the upload modal (<image here>) -- by default, it should come up as the same language the question language dropdown is set to. Changing that value will mean the data you provide will not save to the right spot in the database, and it will not appear correctly for students.
+## Text Fields and Media
+All text fields that use this editor allow you to upload image / audio / video media:
+
+!! Image of WYSIWYG editor !!
+
+This means that for the question text, options, or feedback, you can include media elements.
+
+When uploading images, audio, or video, you should also include all of the metadata fields, like alt-text, descriptions, transcript files, and caption files, so the media is accessible for all your students. Make sure that you **do not** change the language setting at the upload modal (<image here>) -- by default, it should come up as the same language the question language dropdown is set to. Changing that value will mean the data you provide will not save to the right spot in the database, and it will not appear correctly for students.
 
 ## Shared Options for Multiple Choice & Reflection Questions
 There are a set of three option checkboxes for the multiple choice and reflection questions.
@@ -77,6 +84,12 @@ This checkbox is a shortcut for changing the question type between Multiple Choi
 ## Description
 You will use this question when you want students to record their voices and submit a recording. Students can record and playback the audio as many times as they wish before submitting the final recording to the server. There is no way to "recover" previously recorded audio -- each recording over-writes previous recordings.
 
+### Author View
+!! Image of audio record tool authoring !!
+
+### Student View
+!! Image of audio record tool !!
+
 ## Other Authored Inputs
 You can set the time-limit for the audio recording, to adjust to the expected length of audio. The default (and maximum allowable) is 240 seconds (4 minutes), and can be as low as 1 second (though this is unrealistic and will not capture any audio).
 
@@ -93,6 +106,12 @@ You can provide a feedback string that the student sees after submitting their a
 # Drag and Drop
 ## Description
 Drag and drop allows authors to define a background image, draggable answers, and drop zones. The idea is for students to drag the draggable answers and place them in the correct locations on top of the background image.
+
+### Author View
+!! Image of drag and drop authoring !!
+
+### Student View
+!! Image of drag and drop !!
 
 ## Other Authored Inputs
 ### Target Image
@@ -111,6 +130,14 @@ There are two types of zones, snap and drop. For snap zones, the draggable image
 For each type of zone, you can create them by region (drawing freehand) or by uploading an image (the zone will be initially sized to match the image size). For both options, you can resize the zone after it is created, and move it around on the target image.
 
 !!Image of zone creation options!!
+
+For accessibility, you should add a label to each zone that can be read out loud by a screenreader. To do this, click on the zone, and a tooltip should appear with a `label` field.
+
+!! Image of zone label tooltip !!
+
+Do delete a zone, click on it, and then the trash can icon on the right of the tooltip.
+
+!! Image of delete zone icon !!
 
 #### Visibility
 !!Image of check box!!
@@ -133,6 +160,12 @@ The bottom of the authoring view gives you input for the correct feedback and th
 ## Description
 This question type is meant to be used mostly with other tools. For example, your students might create a model in Turtle Blocks, which they can submit as their solution to a File Upload question.
 
+### Author View
+!! Image of file upload author !!
+
+### Student View
+!! Image of file upload !!
+
 ## Other Authored Inputs
 None
 
@@ -146,10 +179,24 @@ You can provide a feedback string that the student sees after submitting their f
 ## Description
 These questions involve the student placing a set of images into the correct order, typically so the story told by the images makes logical sense. The images are dragged down from a central "cloud" onto an answer bar, and they will snap together.
 
+### Author View
+!! Image of Image Sequence author !!
+
+### Student View
+!! Image of Image Sequence !!
+
 ## Other Authored Inputs
 You will need to make sure your images are no more than 100px wide, before uploading them. The tool will **not** scale your images for you. Each image needs to be added, and then collectively they need to be assigned the "correct answer" order.
 
 !!Image of the image cards with order selection dropdown!!
+
+Note that adding a new option automatically adds the option to the question, but in order to save the image or sequence number, you need to click the `Save Changes` button.
+
+!!! Image of save changes button !!!
+
+You can also delete the image with the `X` icon on the upper-right.
+
+!! Image of the delete icon !!
 
 ## Indicating Correctness
 Once the numbers are in the correct order, you need to click the `Save Option Changes` button. This saves the correct answer on the server.
@@ -157,31 +204,140 @@ Once the numbers are in the correct order, you need to click the `Save Option Ch
 !! Image of the save options button !!
 
 ## Providing Feedback
-There are two fields for feedback, one for the correct answer, and another for all incorrect answers.
+There are two fields for feedback, one for the correct answer, and another for all incorrect responses.
 
 !! Image of the two feedback fields !!
 
 # Movable Word -- Fill in the Blank
 ## Description
+In this question type, students are presented with a word cloud and a sentence with a blank space in it (currently we only support one blank space). Students must drag the correct word from the cloud down into the space. They can drag the current word back and replace it with another one, as often as they want, before submitting.
+
+### Author View
+!! Image of FITB Author !!
+
+### Student View
+!! Image of FITB !!
+
 ## Other Authored Inputs
+Each word or phrase that you want to appear in the word cloud must be entered as a separate option.
+
+!! Image of an option bar. !!
+
+Each option has several controls inside. The radio button on the left indicates the correct option (more in the next section), and the dropdown menu on the right lets you select a word type for this option.
+
+!! Image of word type selector !!
+
+Each word type shows up as a different color when the question is rendered for the student.
+
+!! Image of the rendered word cloud !!
+
+You can also delete the option with the `X` icon on the right.
+
+!! Image of the delete icon !!
+
 ## Indicating Correctness
+To indicate which of the word choices is the correct one, you need to select the radio button in that option. Doing so will turn it solid green.
+
+!! Image of a selected option radio button !!
+
 ## Providing Feedback
+At the bottom of the question, there are two feedback fields. One is for the correct answer, and the other is provided for all incorrect responses.
+
+!! Image of the two feedback fields !!
 
 # Movable Word -- Sandbox
 ## Description
+This version of Movable Word is meant for the students to practice reading the words out loud. As in other versions, the words appear in a word cloud. Students can drag the words down to an answer region, where they will snap together. A recording tool is present to record the students speaking the sentence they formed; each recording overwrites previous recordings. To complete the question, students submit one of their audio recordings.
+
+### Author View
+!! Image of MW Sandbox Author !!
+
+### Student View
+!! Image of MW Sandbox Student !!
+
 ## Other Authored Inputs
+Each word or phrase that you want to appear in the word cloud must be entered as a separate option.
+
+!! Image of an option bar. !!
+
+Each option has several controls inside. The dropdown menu on the right lets you select a word type for this option.
+
+!! Image of word type selector !!
+
+Each word type shows up as a different color when the question is rendered for the student.
+
+!! Image of the rendered word cloud !!
+
+You can also delete the option with the `X` icon on the right.
+
+!! Image of the delete icon !!
+
 ## Indicating Correctness
+All audio submissions are considered correct, so no special indicator is required.
+
 ## Providing Feedback
+A single feedback input allows authors to show students a message after submitting their audio recording.
+
+!! Image of the feedback field !!
 
 # Movable Word -- Sentence
 ## Description
+This version of Movable Word is an assessment tool for joining words or symbols, and student responses will be evaluated for correctness. As in other versions, the words appear in a word cloud. Students can drag the words down to an answer region, where they will snap together. Students can unsnap their current answer at any word in the chain, and start over. When they feel like they have constructed the entire word chain correctly, they can submit it.
+
+### Author View
+!! Image of MW Sentence Author !!
+
+### Student View
+!! Image of MW Sentence Student !!
+
 ## Other Authored Inputs
+Each word or phrase that you want to appear in the word cloud must be entered as a separate option.
+
+!! Image of an option bar. !!
+
+Each option has several controls inside. On the left is a dropdown menu with a set of numbers, used to indicate correctness (see next section). The dropdown menu on the right lets you select a word type for this option.
+
+!! Image of word type selector !!
+
+Each word type shows up as a different color when the question is rendered for the student.
+
+!! Image of the rendered word cloud !!
+
+You can also delete the option with the `X` icon on the right.
+
+!! Image of the delete icon !!
+
 ## Indicating Correctness
+Correctness is evaluated as getting the words in the right order -- the order specified by the numbers on the left of each option box. Currently, all options must have a number associated with them, i.e. there can be **no** unused word choices. Leaving an option box at `N/A` means the authoring tool will automatically insert that option into the correct sequence.
+
+Note that adding a new option automatically adds the option to the question, but in order to save the text, word type, or sequence number, you need to click the `Save Changes` button.
+
+!!! Image of save changes button !!!
+
 ## Providing Feedback
+Two feedback fields at the bottom of the question allow you to enter a correct feedback response, or an incorrect feedback response (shown for all incorrect word combinations).
+
+!! Image of feedback fields !!
 
 # Multiple Choice -- Multiple Select
 ## Description
+This question type presents a set of choices to the student, and they have to select one or more as the correct answer.
+
+### Author View
+!! Image of MC MS author !!
+
+### Student View
+!! Image of MC MS !!
+
 ## Other Authored Inputs
+Each choice will appear as a separate option bar.
+
+!! Image of an option bar. !!
+
+Each option has a checkbox on the left, used to indicate correctness (see next section). You can also delete the option with the `X` icon on the right.
+
+!! Image of the delete icon !!
+
 ## Indicating Correctness
 ## Providing Feedback
 
