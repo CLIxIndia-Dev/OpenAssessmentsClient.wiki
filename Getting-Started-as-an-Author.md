@@ -25,14 +25,14 @@ Then, click the `New` button on the upper-right of the screen.
 Enter a title for your assessment. You can edit this later, but it is what will show up in the list-view screen, so make sure that the title is specific to the content (i.e. `Quiz 1 on animal types` would be better than `My assessment`). Note that all instructors will see the same list of assessments.
 
 ## Questions (link to new page)
-You can add new questions to your assessment via the `Add Question` button:
+Once created, you can add new questions to your assessment via the `Add Question` button:
 
 !! Image of add question button !!
 
 For detailed information about the options for each question type, please see [this other page](#).
 
 ## Assessment Options
-Each assessment activity has two options that you can set, `N of M` and `Unlock Previous`. They show up below the title field, and are described in more detail below.
+Once created, each assessment activity has two options that you can set, `N of M` and `Unlock Previous`. They show up below the title field, and are described in more detail below.
 
 !! Image of the two option dropdowns !!
 
