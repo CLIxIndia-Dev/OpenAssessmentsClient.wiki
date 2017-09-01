@@ -41,16 +41,67 @@ Each assessment activity has two options that you can set, `N of M` and `Unlock 
 
 !! Image of Next and Previous buttons !!
 
+For students, they will see an `N of M` heading that indicates how many questions they need to answer correctly, and how many they have already completed.
+
+!! Image of N of M heading in the player !!
+
 ### Unlock Previous
+`Unlock Previous` allows the author to show the `Previous` button to students, whether `always` or `never`. By default it is set to `never`, which means that for non-`N of M` questions, the students must answer each question correctly, in sequence. When this setting is set to `always`, students can skip around the assessment and answer the questions in any order.
+
+!! Image of Next and Previous !!
 
 # Assessment Actions
+From the list of assessments and catalogs, you can perform four actions on each assessment. By default, clicking on the assessment row itself causes the page to load either the 1) Edit Assessment page (if the assessment is unpublished), or the 2) Preview Assessment page (if the assessment is published).
+
+The row itself contains the assessment title -- this is why it's important to give each assessment a meaningful name. Once you identify your assessment, you'll see that there is an icon in the middle of the row.
+
+!! Icon in middle of row !!
+
+This indicates the published / unpublished state of the assessment, which will be described in detail in the next section. When the icon appears as a cloud with a green checkmark in it, that means the assessment has already been published, so clicking on the row will take you to the assessment preview.
+
+!! Image of published icon !!
+
+If the image is a gray cloud with an up arrow in it, then the assessment is unpublished, and clicking on the row takes you to the edit assessment page.
+
+!! Image of unpublished icon !!
+
+When you hover over the row, you can see three or four more icons appear on the right (depending on the published state of the assessment. These additional icons give you access to more assessment functionality.
+
+For unpublished assessments, there are three additional icons:
+!! Image of the three icons on hover !!
+
+For published assessments, there are four additional icons:
+!! Image of the four icons on hover !!
+
 ## Publish / Unpublish (link to new page)
+More details about publishing / unpublishing and the implications are provided on [this other page](#).
+
+While this icon is used to indicate the published / unpublished state of the assessment, it is also a toggle button you can use to change the published state. If the assessment is currently published, clicking on the icon will convert the assessment to an unpublished state, meaning that you can edit the assessment. If the assessment is currently unpublished, you can publish it by clicking on the icon, which means that you can then preview the assessment / generate an embed code for your students.
 
 ## Edit
+The edit icon is only enabled (a bright color) when the assessment is unpublished. Clicking on it lets you edit the assessment and its questions.
+
+!! Image of active edit icon !!
+
+When the assessment is published, the edit icon will be disabled / grayed out. Clicking on it takes you to the assessment preview.
+
+!! Image of disabled edit icon !!
 
 ## Preview
+The preview icon is only enabled (a bright color) when the assessment is published. Clicking on it lets you preview the assessment and interact with its questions.
+
+!! Image of active preview icon !!
+
+When the assessment is unpublished, the edit preview will be disabled / grayed out. Clicking on it takes you to the assessment editor.
+
+!! Image of disabled preview icon !!
 
 ## Delete
+Deleting an assessment is permanent -- so you will get an alert confirming that you want to delete the assessment, when you click this button. 
+
+!! Image of the delete icon !!
+
+Currently, deleting an assessment does not delete its questions; however, since there is no "search and add existing questions" interface, you cannot find old questions and re-use them. So, deleting an assessment effectively removes the questions from your access.
 
 ## Generate embed code
 !! Image of the embed code button !!
