@@ -123,8 +123,14 @@ Drag and drop allows authors to define a background image, draggable answers, an
 ### Target Image
 The target image is the background upon which the zones and draggables will be placed. You must have one for this question type, and the dimensions must be <= **920x300px** -- and the tool will preserve these, i.e. the image will not be scaled or resized when shown to students. So make sure to upload the image in the final resolution that you want students to see it.
 
+!! Image of target image add button !!
+
+!! Image of target image replace button !!
+
 ### Draggable Answers
 These are the images that students will drag and drop onto the target image. 
+
+!! Image of the draggable answers region !!
 
 ### Zones
 Zones are the regions on the target image that will accept the draggables. You should make sure that they **do not** overlap, otherwise the server will not be able to guarantee a correct evaluation of the response.
@@ -137,7 +143,7 @@ For each type of zone, you can create them by region (drawing freehand) or by up
 
 !!Image of zone creation options!!
 
-For accessibility, you should add a label to each zone that can be read out loud by a screenreader. To do this, click on the zone, and a tooltip should appear with a `label` field.
+For accessibility, you should add a label to each zone that can be read out loud by a screenreader. To do this, click on the zone, and a tooltip should appear with a `label` field. Once you've typed into the `label` field, **make sure you tab out** to save your changes. Clicking elsewhere without tabbing out of the field causes the tooltip to disappear and **not save** your `label` text.
 
 !! Image of zone label tooltip !!
 
