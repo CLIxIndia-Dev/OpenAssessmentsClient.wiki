@@ -41,22 +41,28 @@ Subsequent questions are moved up in terms of sequence order.
 #### Question Name
 This field is used to help identify the question. Currently it is not shown anywhere other than when editing the question, but should be populated with a name that will help you easily identify the question (i.e. `Forces on a  ball rolling down ramp` would be better than `Question 1`). Future iterations of this tool may allow authors to search the question bank, and this name will be helpful in finding the question.
 
+!! Image of the name !!
+
 #### Language
 For all the text in a question, we support three languages: English (default), Hindi, and Telugu. Selecting a different language in this menu causes all the language fields for the question to "reset", allowing authors to input translations for each text field. 
 
 **NOTE: Because all the text is reset when the language setting changes, images and media files will also need to be uploaded for each language.**
+
+!! Image of the dropdown !!
 
 #### Question Text
 All question types have a question stem or prompt that is shown to students, for example "What is the color of the sky?". This field supports basic text formatting and image / audio / video upload.
 
 For Movable Words -- Fill in the Blank questions, you need to make sure that you include one (and only one) `[ _ ]` in the question text, to indicate where the blank should go, otherwise this question will break and the assessment will not render for students. Make sure that no punctuation is next to the `[ _ ]` (or include a space: `[ _ ] .` works, but `[ _ ].` breaks). For example: `The sky is [ _ ] .`. We currently do **not** support more than one blank space.
 
+!! Image of the question text field !!
+
 ## Text Fields and Media
 All text fields that use this editor allow you to upload image / audio / video media:
 
 !! Image of WYSIWYG editor !!
 
-This means that for the question text, options, or feedback, you can include media elements.
+This means that for the question text (non-fill-in-the-blank), options (non-fill-in-the-blank), or feedback, you can include media elements.
 
 When uploading images, audio, or video, you should also include all of the metadata fields, like alt-text, descriptions, transcript files, and caption files, so the media is accessible for all your students. Make sure that you **do not** change the language setting at the upload modal (<image here>) -- by default, it should come up as the same language the question language dropdown is set to. Changing that value will mean the data you provide will not save to the right spot in the database, and it will not appear correctly for students.
 
