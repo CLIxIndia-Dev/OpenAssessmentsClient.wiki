@@ -293,15 +293,15 @@ Each option has several controls inside. The dropdown menu on the right lets you
 
 Each word type shows up as a different color when the question is rendered for the student.
 
-!! Image of the rendered word cloud !!
+![Movable words sandbox, word cloud](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/mw_sandbox_word_cloud.png)
 
 You can also delete the option with the `X` icon on the right.
 
-!! Image of the delete icon !!
+![Movable words sandbox, delete option button](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mw_sandbox_delete_option.png)
 
 You can set the time-limit for the audio recording, to adjust to the expected length of audio. The default (and maximum allowable) is 240 seconds (4 minutes), and can be as low as 1 second (though this is unrealistic and will not capture any audio).
 
-!! Image of the time length input !!
+![Movable words sandbox, input field for setting the audio record time limit](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mw_sandbox_time_limit.png)
 
 ## Indicating Correctness
 All audio submissions are considered correct, so no special indicator is required.
@@ -309,106 +309,109 @@ All audio submissions are considered correct, so no special indicator is require
 ## Providing Feedback
 A single feedback input allows authors to show students a message after submitting their audio recording.
 
-!! Image of the feedback field !!
+![Movable words sandbox, feedback field](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mw_sandbox_feedback.png)
 
 # Movable Word -- Sentence
 ## Description
 This version of Movable Word is an assessment tool for joining words or symbols, and student responses will be evaluated for correctness. As in other versions, the words appear in a word cloud. Students can drag the words down to an answer region, where they will snap together. Students can unsnap their current answer at any word in the chain, and start over. When they feel like they have constructed the entire word chain correctly, they can submit it.
 
 ### Author View
-!! Image of MW Sentence Author !!
+
+![Movable words sentence authoring view](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mw_sentence.png)
 
 ### Student View
-!! Image of MW Sentence Student !!
+
+![Movable words sentence preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/mw_sentence.png)
 
 ## Other Authored Inputs
 Each word or phrase that you want to appear in the word cloud must be entered as a separate option.
 
-!! Image of an option bar. !!
+
+![Movable words sentence, option bar](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mw_sentence_option_bar.png)
 
 Each option has several controls inside. On the left is a dropdown menu with a set of numbers, used to indicate correctness (see next section). The dropdown menu on the right lets you select a word type for this option.
 
-!! Image of word type selector !!
+![Movable words sentence, option word type selector](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mw_sentence_word_type_selector.png)
 
 Each word type shows up as a different color when the question is rendered for the student.
 
-!! Image of the rendered word cloud !!
+![Movable words sentence, word cloud](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/mw_sentence_word_cloud.png)
 
 You can also delete the option with the `X` icon on the right.
 
-!! Image of the delete icon !!
+![Movable words sentence, delete word option button](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mw_sentence_delete_option.png)
 
 ## Indicating Correctness
 Correctness is evaluated as getting the words in the right order -- the order specified by the numbers on the left of each option box. Currently, all options must have a number associated with them, i.e. there can be **no** unused word choices. Leaving an option box at `N/A` means the authoring tool will automatically insert that option into the correct sequence.
 
 Note that adding a new option automatically adds the option to the question, but in order to save the text, word type, or sequence number, you need to click the `Save Changes` button.
 
-!!! Image of save changes button !!!
+![Movable words sentence, button for saving option changes](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mw_sentence_save_changes_button.png)
 
 ## Providing Feedback
 Two feedback fields at the bottom of the question allow you to enter a correct feedback response, or an incorrect feedback response (shown for all incorrect word combinations).
 
-!! Image of feedback fields !!
+![Movable words sentence, feedback input fields](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mw_sentence_feedback_fields.png)
 
 # Multiple Choice -- Multiple Select
 ## Description
 This question type presents a set of choices to the student, and they have to select one or more as the correct answer.
 
 ### Author View
-!! Image of MC MS author !!
+![Authoring view of a multiple-select, multiple-choice question](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_ms.png)
 
 ### Student View
-!! Image of MC MS !!
+![Preview of a multiple-select, multiple-choice question](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/mc_ms.png)
 
 ## Other Authored Inputs
 Each choice will appear as a separate option bar.
 
-!! Image of an option bar. !!
+![Multiple-select, multiple-choice question option bar](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_ms_option_bar.png)
 
 Each option has a checkbox on the left, used to indicate correctness (see next section). You can also delete the option with the `X` icon on the right.
 
-!! Image of the delete icon !!
+![Multiple-select, multiple-choice question delete option icon](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_ms_delete_option.png)
 
 ## Indicating Correctness
 To indicate which set of choices is correct, you need to check the boxes on the left of each choice:
 
-!! Image of a checked choice !!
+![Multiple-select, multiple-choice question's correct options render with a green, checked box on the left](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_ms_correct_choice.png)
 
 Students must select **all** of the same boxes that you check. A subset of the correct choices will be evaluated as **incorrect**, i.e. the checkboxes indicate `AND`, not `OR` (both `a` AND `c` are required to be correct, **not** either `a` OR `c` are correct).
 
 ## Providing Feedback
 Two feedback fields are provided for you, one for the correct answer feedback, and the other for all incorrect responses.
 
-!! Image of two feedback fields !!
+![Multiple-select, multiple-choice question feedback input fields](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_ms_feedback_fields.png)
 
 # Multiple Choice
 ## Description
 This question type presents a set of choices to the student, and they have to select one, and only one, as the correct answer.
 
 ### Author View
-!! Image of MC author !!
+![Single-select, multiple-choice question authoring view](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc.png)
 
 ### Student View
-!! Image of MC !!
+![Single-select, multiple-choice question preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/mc.png)
 
 ## Other Authored Inputs
 Each choice will appear as a separate option bar.
 
-!! Image of an option bar. !!
+![Single-select, multiple-choice question option view](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_option_bar.png)
 
 Each option has a radio button on the left, used to indicate correctness (see next section). You can also delete the option with the `X` icon on the right.
 
-!! Image of the delete icon !!
+![Single-select, multiple-choice question delete option icon](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_delete_option.png)
 
 ## Indicating Correctness
 To indicate which set of choices is correct, you need to check the radio button on the left of the correct choice:
 
-!! Image of a checked choice !!
+![Single-select, multiple-choice question shows the correct option with a green, filled-in radio button](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_correct_option.png)
 
 ## Providing Feedback
 For these questions, each choice has its own feedback field.
 
-!! Image of the feedback field inside the option bar !!
+![Single-select, multiple-choice question feedback fields within each option bar](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_feedback_field.png)
 
 You can type in individual, per-choice feedback. The feedback associated with the submitted response will be returned and displayed to the student. This means that you can provide choice-specific incorrect feedback, which is unique to this question type.
 
@@ -417,19 +420,19 @@ You can type in individual, per-choice feedback. The feedback associated with th
 This question type presents a set of choices to the student, and they have to select one or more and submit them with no evaluation of correctness. This is typically used for a survey-type situation, i.e. `What did you learn in  this lesson?`.
 
 ### Author View
-!! Image of MC MSR author !!
+![Multiple-select, multiple-choice reflection question authoring view](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_msr.png)
 
 ### Student View
-!! Image of MC MSR !!
+![Multiple-select, multiple-choice reflection question preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/mc_msr.png)
 
 ## Other Authored Inputs
 Each choice will appear as a separate option bar.
 
-!! Image of an option bar. !!
+![Multiple-select, multiple-choice reflection question option bar](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_msr_option_bar.png)
 
 You can also delete the option with the `X` icon on the right.
 
-!! Image of the delete icon !!
+![Multiple-select, multiple-choice reflection question delete option icon](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_msr_delete_option.png)
 
 ## Indicating Correctness
 Since all submissions are acceptable, there is no way to indicate or evaluate correctness.
@@ -437,26 +440,26 @@ Since all submissions are acceptable, there is no way to indicate or evaluate co
 ## Providing Feedback
 A single feedback field is at the bottom of the question, which is shown to the student upon submission of their response.
 
-!! Image of feedback field !!
+![Multiple-select, multiple-choice reflection question feedback field](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_msr_feedback_field.png)
 
 # Multiple Choice -- Reflection
 ## Description
 This question type presents a set of choices to the student, and they have to select one and submit it with no evaluation of correctness. This is typically used for a survey-type situation, i.e. `How easily did you understand this lesson?`.
 
 ### Author View
-!! Image of MC R author !!
+![Single-select, multiple-choice reflection question authoring view](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_r.png)
 
 ### Student View
-!! Image of MC R !!
+![Single-select, multiple-choice reflection question preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/mc_r.png)
 
 ## Other Authored Inputs
 Each choice will appear as a separate option bar.
 
-!! Image of an option bar. !!
+![Single-select, multiple-choice reflection question option bar](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_r_option_bar.png)
 
 You can also delete the option with the `X` icon on the right.
 
-!! Image of the delete icon !!
+![Single-select, multiple-choice reflection question delete option icon](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_r_delete_option.png)
 
 ## Indicating Correctness
 Since all submissions are acceptable, there is no way to indicate or evaluate correctness.
@@ -464,22 +467,22 @@ Since all submissions are acceptable, there is no way to indicate or evaluate co
 ## Providing Feedback
 A single feedback field is at the bottom of the question, which is shown to the student upon submission of their response.
 
+![Single-select, multiple-choice reflection question feedback input field](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mc_r_feedback_field.png)
+
 # Short Answer
 ## Description
 This question type shows a text entry box to the student and accepts text input.
 
 ### Author View
-!! Image of author view !!
+![Short answer text response, authoring view](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/short_answer.png)
 
 ### Student View
-!! Image of student view !!
+![Short answer text response, preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/short_answer.png)
 
 ## Other Authored Inputs
 You can select the size of the displayed text box (small, medium, or large). While the assessment player does not enforce any text limitations, the box size is supposed to indicate to the student how much to type. For example, a small box will accept a couple of words, while a large box will accept a paragraph. So depending on what you are asking the students to type out, you can select an appropriately sized text entry box.
 
-!! Image of box size selector !!
-
-!! Image of rendered box size in player !! 
+![Short answer text response, response box selector](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/short_answer_box_selector.png)
 
 ## Indicating Correctness
 All text entries are accepted, so there is no way to indicate correctness.
@@ -487,4 +490,4 @@ All text entries are accepted, so there is no way to indicate correctness.
 ## Providing Feedback
 A single feedback field is provided at the bottom of the question. This is shown to the student upon submission of their response.
 
-!! Image of feedback field !!
+![Short answer text response, feedback input field](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/short_answer_feedback_field.png)
