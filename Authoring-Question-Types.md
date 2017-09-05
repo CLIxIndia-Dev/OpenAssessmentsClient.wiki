@@ -176,20 +176,22 @@ A check box is provided to either show or hide the zones for the student. Hiding
 ## Indicating Correctness
 To indicate correctness, you need to select the matching zone for each droppable. Each zone has a label, like `Zone A` -- these appear in the dropdown list in each draggable. Picking the zone label indicates that the draggable needs to be dropped in that zone to be `correct`. Multiple draggables can be assigned to the same zone, and all the draggables must be in their correct zone for the entire answer to be correct. For draggables that are not part of the correctness calculation, you can leave the dropdown as `Select Answer`. 
 
-!!Image of zones with answers selected!!
+![Drag and drop, zone dropdown for draggable answers](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/drag_and_drop_answer_selector.png)
 
 ## Providing Feedback
 The bottom of the authoring view gives you input for the correct feedback and the incorrect feedback. The incorrect feedback will be shown to the student for every incorrect combination submitted as a response.
+
+![Drag and drop feedback fields](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/drag_and_drop_feedback.png)
 
 # File Upload
 ## Description
 This question type is meant to be used mostly with other tools. For example, your students might create a model in Turtle Blocks, which they can submit as their solution to a File Upload question.
 
 ### Author View
-!! Image of file upload author !!
+![File upload authoring view](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/file_upload.png)
 
 ### Student View
-!! Image of file upload !!
+![File upload preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/file_upload.png)
 
 ## Other Authored Inputs
 None
@@ -205,89 +207,89 @@ You can provide a feedback string that the student sees after submitting their f
 These questions involve the student placing a set of images into the correct order, typically so the story told by the images makes logical sense. The images are dragged down from a central "cloud" onto an answer bar, and they will snap together.
 
 ### Author View
-!! Image of Image Sequence author !!
+![Image sequence authoring view](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/image_sequence.png)
 
 ### Student View
-!! Image of Image Sequence !!
+![Image sequence preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/image_sequence.png)
 
 ## Other Authored Inputs
 You will need to make sure your images are no more than 100px wide, before uploading them. The tool will **not** scale your images for you. Each image needs to be added, and then collectively they need to be assigned the "correct answer" order.
 
-!!Image of the image cards with order selection dropdown!!
+![Image sequence, image option order dropdown](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/image_sequence_order_dropdown.png)
 
 Note that adding a new option automatically adds the option to the question, but in order to save the image or sequence number, you need to click the `Save Changes` button.
 
-!!! Image of save changes button !!!
+![Image sequence, save changes button for image options](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/image_sequence_save_changes_button.png)
 
 You can also delete the image with the `X` icon on the upper-right.
 
-!! Image of the delete icon !!
+![Image sequence, delete option button](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/imgae_sequence_delete_x.png)
 
 ## Indicating Correctness
 Once the numbers are in the correct order, you need to click the `Save Option Changes` button. This saves the correct answer on the server.
 
-!! Image of the save options button !!
+![Image sequence, save changes button for image options](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/image_sequence_save_changes_button.png)
 
 ## Providing Feedback
 There are two fields for feedback, one for the correct answer, and another for all incorrect responses.
 
-!! Image of the two feedback fields !!
+![Image sequence, feedback fields](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/image_sequence_feedback.png)
 
 # Movable Word -- Fill in the Blank
 ## Description
 In this question type, students are presented with a word cloud and a sentence with a blank space in it (currently we only support one blank space). Students must drag the correct word from the cloud down into the space. They can drag the current word back and replace it with another one, as often as they want, before submitting.
 
 ### Author View
-!! Image of FITB Author !!
+![Fill-in-the-blank authoring view](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/fitb.png)
 
 ### Student View
-!! Image of FITB !!
+![Fill-in-the-blank preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/fitb.png)
 
 ## Other Authored Inputs
 Each word or phrase that you want to appear in the word cloud must be entered as a separate option.
 
-!! Image of an option bar. !!
+![Fill-in-the-blank option bar](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/fitb_option_bar.png)
 
 Each option has several controls inside. The radio button on the left indicates the correct option (more in the next section), and the dropdown menu on the right lets you select a word type for this option.
 
-!! Image of word type selector !!
+![Fill-in-the-blank option word type selector](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/fitb_word_type_selector.png)
 
 Each word type shows up as a different color when the question is rendered for the student.
 
-!! Image of the rendered word cloud !!
+![Fill-in-the-blank word cloud](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/fitb_word_cloud.png)
 
 You can also delete the option with the `X` icon on the right.
 
-!! Image of the delete icon !!
+![Fill-in-the-blank delete option icon](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/fitb_delete_option.png)
 
 ## Indicating Correctness
 To indicate which of the word choices is the correct one, you need to select the radio button in that option. Doing so will turn it solid green.
 
-!! Image of a selected option radio button !!
+![Fill-in-the-blank green, filled radio button that indicates the correct option](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/fitb_correct_selection.png)
 
 ## Providing Feedback
 At the bottom of the question, there are two feedback fields. One is for the correct answer, and the other is provided for all incorrect responses.
 
-!! Image of the two feedback fields !!
+![Fill-in-the-blank feedback fields](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/fitb_feedback.png)
 
 # Movable Word -- Sandbox
 ## Description
 This version of Movable Word is meant for the students to practice reading the words out loud. As in other versions, the words appear in a word cloud. Students can drag the words down to an answer region, where they will snap together. A recording tool is present to record the students speaking the sentence they formed; each recording overwrites previous recordings. To complete the question, students submit one of their audio recordings.
 
 ### Author View
-!! Image of MW Sandbox Author !!
+![Movable words sandbox, authoring view](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mw_sandbox.png)
 
 ### Student View
-!! Image of MW Sandbox Student !!
+![Movable words sandbox, preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/mw_sandbox.png)
 
 ## Other Authored Inputs
 Each word or phrase that you want to appear in the word cloud must be entered as a separate option.
 
-!! Image of an option bar. !!
+![Movable words sandbox, option bar](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mw_sandbox_option_bar.png)
 
 Each option has several controls inside. The dropdown menu on the right lets you select a word type for this option.
 
-!! Image of word type selector !!
+![Movable words sandbox, option word type selector](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/mw_sandbox_word_type_selector.png)
 
 Each word type shows up as a different color when the question is rendered for the student.
 
