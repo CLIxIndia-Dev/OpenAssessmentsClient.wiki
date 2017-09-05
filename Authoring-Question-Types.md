@@ -8,7 +8,7 @@ On the top-right of each question, you'll see three icons for preview, move, and
 ![Question icons: preview, move, and delete](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/question_action_icons.png)
 
 #### Preview
-![preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/md_visibility.svg)
+![preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/md_visibility.svg?sanitize=true)
 
 When clicking the `preview` icon, you will see how the question stem and options would render for the student, though you will not be able to interact with the question. For example, for Movable Words -- Fill in the Blank, the preview will turn the authoring UI:
 
@@ -21,7 +21,7 @@ Into this:
 Clicking the "Close Preview" button returns you to authoring view.
 
 #### Move
-![move](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/md_swap_vert.svg)
+![move](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/md_swap_vert.svg?sanitize=true)
 
 For students, questions will appear in the order that they appear in the assessment authoring page. To change the order of questions, authors need to use this `move` button. Clicking `move` changes the question header and shows three options: Move up, Move down, and Close.
 
@@ -30,7 +30,8 @@ For students, questions will appear in the order that they appear in the assessm
 Clicking the `move up` arrow will swap the current question with the previous one. Clicking the `move down` arrow will swap the current question with the next one, and clicking `close` will keep the question in the same location and return the user to the normal question header.
 
 #### Delete
-![delete](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/md_delete.svg)
+![delete](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/md_delete.svg?sanitize=true)
+
 This permanently deletes the question from the assessment and the system -- there is **no** way to recover the question. An alert window will appear, confirming that you wish to permanently delete the question.
 
 ![Alert window for deleting a question from an assessment](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/delete_question_alert.png)
