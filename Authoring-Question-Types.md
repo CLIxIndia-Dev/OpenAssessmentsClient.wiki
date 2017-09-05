@@ -223,7 +223,7 @@ Note that adding a new option automatically adds the option to the question, but
 
 You can also delete the image with the `X` icon on the upper-right.
 
-![Image sequence, delete option button](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/imgae_sequence_delete_x.png)
+![Image sequence, delete option button](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/image_sequence_delete_x.png)
 
 ## Indicating Correctness
 Once the numbers are in the correct order, you need to click the `Save Option Changes` button. This saves the correct answer on the server.
