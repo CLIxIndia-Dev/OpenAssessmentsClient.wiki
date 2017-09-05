@@ -5,35 +5,35 @@ Some of the question fields are shared across all or multiple question types, so
 ### Actions
 On the top-right of each question, you'll see three icons:
 
-!!Image of the question action icons!!
+![Question icons: preview, move, and delete](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/question_action_icons.png)
 
 These correspond to:
-* Preview (screenshot of the preview icon)
-* Move (screenshot of the move icon)
-* Delete (screenshot of the delete icon)
+* Preview (![preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/md_visibility.svg))
+* Move (![move](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/md_swap_vert.svg))
+* Delete (![delete](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/md_delete.svg))
 
 #### Preview
 When clicking the `preview` icon, you will see how the question stem and options would render for the student, though you will not be able to interact with the question. For example, for Movable Words -- Fill in the Blank, the preview will turn the authoring UI:
 
-!!image of fill-in-the-blank authoring view!!
+![Fill-in-the-blank authoring form](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/fitb.png)
 
 Into this:
 
-!!image of fill-in-the-blank student view!!
+![Fill-in-the-blank preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/fitb.png)
 
 Clicking the "Close Preview" button returns you to authoring view.
 
 #### Move
 For students, questions will appear in the order that they appear in the assessment authoring page. To change the order of questions, authors need to use this `move` button. Clicking `move` changes the question header and shows three options: Move up, Move down, and Close.
 
-!!Image of the move header!!
+![Updated move header for changing question order](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/move_question_header.png)
 
 Clicking the `move up` arrow will swap the current question with the previous one. Clicking the `move down` arrow will swap the current question with the next one, and clicking `close` will keep the question in the same location and return the user to the normal question header.
 
 #### Delete
 This permanently deletes the question from the assessment and the system -- there is **no** way to recover the question. An alert window will appear, confirming that you wish to permanently delete the question.
 
-!!Image of the delete alert window!!
+![Alert window for deleting a question from an assessment](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/delete_question_alert.png)
 
 Subsequent questions are moved up in terms of sequence order.
 
@@ -41,35 +41,47 @@ Subsequent questions are moved up in terms of sequence order.
 #### Question Name
 This field is used to help identify the question. Currently it is not shown anywhere other than when editing the question, but should be populated with a name that will help you easily identify the question (i.e. `Forces on a  ball rolling down ramp` would be better than `Question 1`). Future iterations of this tool may allow authors to search the question bank, and this name will be helpful in finding the question.
 
-!! Image of the name !!
+![Question title input field](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/question_title_field.png)
 
 #### Language
 For all the text in a question, we support three languages: English (default), Hindi, and Telugu. Selecting a different language in this menu causes all the language fields for the question to "reset", allowing authors to input translations for each text field. 
 
 **NOTE: Because all the text is reset when the language setting changes, images and media files will also need to be uploaded for each language.**
 
-!! Image of the dropdown !!
+![Question language select menu](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/question_language_select.png)
 
 #### Question Text
 All question types have a question stem or prompt that is shown to students, for example "What is the color of the sky?". This field supports basic text formatting and image / audio / video upload.
 
 For Movable Words -- Fill in the Blank questions, you need to make sure that you include one (and only one) `[ _ ]` in the question text, to indicate where the blank should go, otherwise this question will break and the assessment will not render for students. Make sure that no punctuation is next to the `[ _ ]` (or include a space: `[ _ ] .` works, but `[ _ ].` breaks). For example: `The sky is [ _ ] .`. We currently do **not** support more than one blank space.
 
-!! Image of the question text field !!
+![Fill-in-the-blank question text input field](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/question_text_field.png)
 
 ## Text Fields and Media
 All text fields that use this editor allow you to upload image / audio / video media:
 
-!! Image of WYSIWYG editor !!
+![Rich-text editor activated, around a text input field](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/wysiwyg_editor.png)
 
 This means that for the question text (non-fill-in-the-blank), options (non-fill-in-the-blank), or feedback, you can include media elements.
 
-When uploading images, audio, or video, you should also include all of the metadata fields, like alt-text, descriptions, transcript files, and caption files, so the media is accessible for all your students. Make sure that you **do not** change the language setting at the upload modal (<image here>) -- by default, it should come up as the same language the question language dropdown is set to. Changing that value will mean the data you provide will not save to the right spot in the database, and it will not appear correctly for students.
+![Three media upload buttons, in the rich-text editor](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/wysiwyg_editor_upload_media.png)
+
+A modal will appear, allowing you to select from an existing media asset of the same type, or uploading a new one.
+
+![New image modal. Top-half lets you select from existing content, bottom half lets you upload a new image.](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/upload_image_modal.png)
+
+When uploading images, audio, or video, you should also include all of the metadata fields, like alt-text, descriptions, transcript files, and caption files, so the media is accessible for all your students.
+
+![Upload image modal, metadata fields.](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/upload_image_metadata.png)
+
+Make sure that you **do not** change the language setting at the upload modal -- by default, it should come up as the same language the question language dropdown is set to. Changing that value will mean the data you provide will not save to the right spot in the database, and it will not appear correctly for students.
+
+![Upload image modal, language select dropdown.](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/upload_image_modal_language_selector.png)
 
 ## Shared Options for Multiple Choice & Reflection Questions
 There are a set of three option checkboxes for the multiple choice and reflection questions.
 
-!!Image of the option checkboxes!!
+![Three checkboxes for multiple choice type questions](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/mc_option_checkboxes.png)
 
 ### Maintain Choice Order
 When this box is checked, all students see the choice order in the order that they are authored. When this box is unchecked, each student will see the choices in a randomly shuffled order.
@@ -77,11 +89,11 @@ When this box is checked, all students see the choice order in the order that th
 ### Multiple Answer
 This checkbox is a shortcut for changing the question type between Multiple Choice and Multiple Choice -- Multiple Select (or Multiple Choice -- Reflection and Multiple Choice -- Multiple Select & Reflection). The single select question shows radio buttons next to each choice, and students can only select one of the given choices.
 
-!!Image of single-select choices!!
+![Single select choices will render as radio buttons](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/single_select_radio_buttons.png)
 
 Multiple select questions show check boxes next to each choice, and students can select one or more of the given choices.
 
-!!Image of multi-select choices!!
+![Multiple select options will render as checkboxes](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/multi_select_options.png)
 
 ### Reflection
 This checkbox is a shortcut for changing the question type between Multiple Choice and Multiple Choice -- Reflection (or Multiple Choice -- Multiple Select and Multiple Choice -- Multiple Select & Reflection). The non-reflection questions need to have a specific right-answer specified while authoring, and provide both correct feedback and incorrect feedback (for each incorrect choice). All the reflection questions accept any response as a valid / correct response, and only provide a generic feedback on submission.
@@ -91,15 +103,15 @@ This checkbox is a shortcut for changing the question type between Multiple Choi
 You will use this question when you want students to record their voices and submit a recording. Students can record and playback the audio as many times as they wish before submitting the final recording to the server. There is no way to "recover" previously recorded audio -- each recording over-writes previous recordings.
 
 ### Author View
-!! Image of audio record tool authoring !!
+![Audio record tool authoring view](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/art.png)
 
 ### Student View
-!! Image of audio record tool !!
+![Audio record tool preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/art.png)
 
 ## Other Authored Inputs
 You can set the time-limit for the audio recording, to adjust to the expected length of audio. The default (and maximum allowable) is 240 seconds (4 minutes), and can be as low as 1 second (though this is unrealistic and will not capture any audio).
 
-!!Image of the time limit setting!!
+![Audio record tool, input field for setting the maximum audio recording time](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/art_time_limit.png)
 
 ## Indicating Correctness
 Audio Record questions are always "correct", as long as the student submits an audio recording, so there is no need to indicate a specific "correct" answer.
@@ -107,58 +119,58 @@ Audio Record questions are always "correct", as long as the student submits an a
 ## Providing Feedback
 You can provide a feedback string that the student sees after submitting their audio recording.
 
-!!Image of the feedback field for ART!!
+![Audio record tool, input field for submission feedback](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/art_feedback.png)
 
 # Drag and Drop
 ## Description
 Drag and drop allows authors to define a background image, draggable answers, and drop zones. The idea is for students to drag the draggable answers and place them in the correct locations on top of the background image.
 
 ### Author View
-!! Image of drag and drop authoring !!
+![Drag and drop authoring view](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/drag_and_drop.png)
 
 ### Student View
-!! Image of drag and drop !!
+![Drag and drop preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/drag_and_drop.png)
 
 ## Other Authored Inputs
 ### Target Image
 The target image is the background upon which the zones and draggables will be placed. You must have one for this question type, and the dimensions must be <= **920x300px** -- and the tool will preserve these, i.e. the image will not be scaled or resized when shown to students. So make sure to upload the image in the final resolution that you want students to see it.
 
-!! Image of target image add button !!
+![Drag and drop, add new target image](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/drag_and_drop_add_image.png)
 
-!! Image of target image replace button !!
+![Drag and drop, replace existing target image](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/drag_and_drop_replace_image.png)
 
 ### Draggable Answers
 These are the images that students will drag and drop onto the target image. 
 
-!! Image of the draggable answers region !!
+![Drag and drop, draggable answers area](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/drag_and_drop_draggables.png)
 
 ### Zones
 Zones are the regions on the target image that will accept the draggables. You should make sure that they **do not** overlap, otherwise the server will not be able to guarantee a correct evaluation of the response.
 
 There are two types of zones, snap and drop. For snap zones, the draggable images will automatically snap to the center of each zone when placed inside the zone. For drop zones, the image will stay where it is placed, within the zone.
 
-!!Image of the two types of zone buttons!!
+![Drag and drop, two buttons that create two different types of zones](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/drag_and_drop_zone_buttons.png)
 
 For each type of zone, you can create them by region (drawing freehand) or by uploading an image (the zone will be initially sized to match the image size). For both options, you can resize the zone after it is created, and move it around on the target image.
 
-!!Image of zone creation options!!
+![Drag and drop, drop-down menu to create a snap zone by region or image](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/drag_and_drop_zone_dropdown.png)
 
 For accessibility, you should add a label to each zone that can be read out loud by a screenreader. To do this, click on the zone, and a tooltip should appear with a `label` field. Once you've typed into the `label` field, **make sure you tab out** to save your changes. Clicking elsewhere without tabbing out of the field causes the tooltip to disappear and **not save** your `label` text.
 
-!! Image of zone label tooltip !!
+![Drag and drop, the label input field appears in a tooltip when you click on a zone](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/drag_and_drop_zone_label.png)
 
 Do delete a zone, click on it, and then the trash can icon on the right of the tooltip.
 
-!! Image of delete zone icon !!
+![Drag and drop, the delete zone button appears in a tooltip when you click on a zone](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/drag_and_drop_zone_delete.png)
 
 #### Visibility
-!!Image of check box!!
+![Drag and drop, zone visibility checkbox](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/drag_and_drop_show_zones.png)
 
 A check box is provided to either show or hide the zones for the student. Hiding the zones can make the question more challenging.
 
-!!Image of hidden zones!!
+![Drag and drop, with zones visible](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/drag_and_drop_zones_visible.png)
 
-!!Image of shown zones!!
+![Drag and drop, with zones hidden](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/student_previews/drag_and_drop_zones_hidden.png)
 
 ## Indicating Correctness
 To indicate correctness, you need to select the matching zone for each droppable. Each zone has a label, like `Zone A` -- these appear in the dropdown list in each draggable. Picking the zone label indicates that the draggable needs to be dropped in that zone to be `correct`. Multiple draggables can be assigned to the same zone, and all the draggables must be in their correct zone for the entire answer to be correct. For draggables that are not part of the correctness calculation, you can leave the dropdown as `Select Answer`. 
