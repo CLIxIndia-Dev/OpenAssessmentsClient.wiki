@@ -8,11 +8,13 @@ On the top-right of each question, you'll see three icons:
 ![Question icons: preview, move, and delete](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/question_action_icons.png)
 
 These correspond to:
-* Preview (![preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/md_visibility.svg))
-* Move (![move](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/md_swap_vert.svg))
+* Preview 
+* Move ![move](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/md_swap_vert.svg)
 * Delete (![delete](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/md_delete.svg))
 
 #### Preview
+![preview](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/md_visibility.svg)
+
 When clicking the `preview` icon, you will see how the question stem and options would render for the student, though you will not be able to interact with the question. For example, for Movable Words -- Fill in the Blank, the preview will turn the authoring UI:
 
 ![Fill-in-the-blank authoring form](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/OpenAssessmentsClient/imgs/authoring_views/fitb.png)
