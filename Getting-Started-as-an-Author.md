@@ -17,6 +17,8 @@ To navigate back up the catalog structure, you can use your browser's `Back` but
 ## "New" button
 To create a new assessment, first navigate to the desired catalog in the UI.
 
+**NOTE: You cannot create assessments in the first, root catalog. You must always navigate to a specific catalog to create an assessment.**
+
 Then, click the `New` button on the upper-right of the screen.
 
 !! Image of the New assessment button !!
