@@ -42,16 +42,28 @@ https://oea.example.com/index.html
 ```
 
 # editableBankId
-For the authoring tool, you need to create an "editable" assessment bank that all the editable assessments are also housed in. 
+For the authoring tool, you need to create an "editable" assessment bank that all the editable assessments are also housed in. There should **only be one** per `qbank` system. If an assessment bank exists with `genusTypeId` == `assessment-bank-genus%3Aeditable%40ODL.MIT.EDU`, then you should use that bank's ID here. 
+
+To create a new editable bank:
 
 1) Create an assessment bank in `qbank`. Do a POST request to `<qbank host>/api/v1/assessment/banks` with a JSON payload: `{"name": "Editable bank", "description": "for editable assessments purposes", "genusTypeId": "assessment-bank-genus%3Aeditable%40ODL.MIT.EDU"}`. You should get a new `bank` object back with an `id` property.
 2) Use that `id` in the `editableBankId` field.
 
+To find an existing editable bank:
+
+1) Fetch all assessment banks, do a GET request to `<qbank host>/api/v1/assessment/banks` and do a "find" in the browser for `assessment-bank-genus%3Aeditable%40ODL.MIT.EDU`.
+
 # publishedBankId
-For the authoring tool, you need to create an "published" assessment bank that all the published assessments are also housed in. 
+For the authoring tool, you need to create an "published" assessment bank that all the published assessments are also housed in. There should **only be one** per `qbank` system. If an assessment bank exists with `genusTypeId` == `assessment-bank-genus%3Apublished%40ODL.MIT.EDU`, then you should use that bank's ID here. 
+
+To create a new published bank:
 
 1) Create an assessment bank in `qbank`. Do a POST request to `<qbank host>/api/v1/assessment/banks` with a JSON payload: `{"name": "Published bank", "description": "for published assessments purposes", "genusTypeId": "assessment-bank-genus%3Apublished%40ODL.MIT.EDU"}`. You should get a new `bank` object back with an `id` property.
 2) Use that `id` in the `publishedBankId` field.
+
+To find an existing published bank:
+
+1) Fetch all assessment banks, do a GET request to `<qbank host>/api/v1/assessment/banks` and do a "find" in the browser for `assessment-bank-genus%3Apublished%40ODL.MIT.EDU`.
 
 # baseEmbedUrl 
 In the authoring tool, when you generate an iframe embed code this is the OEA student player code that the iframe `src` will point to, so it should match the target installation host. If you plan to use it locally, then you would use something like `https://localhost:8888/oea`. If you have a different host, you might need `https://oea.example.com/`.
